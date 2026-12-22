@@ -12,7 +12,7 @@ Only the base packages are requested, not FastAPI/uvicorn `standard` or `all` ex
 | SQLite | Public domain | Canonical local persistence |
 | FastAPI | MIT | Local HTTP routes |
 | Pydantic / pydantic-core | MIT | Typed proposals and validated state |
-| pypdf 6.21.2 | BSD-3-Clause | Local text-based PDF résumé extraction |
+| pypdf 7.4.2 | BSD-3-Clause | Local text-based PDF résumé extraction |
 | uvicorn / Starlette | BSD-3-Clause | Local server and HTTP implementation |
 | anyio | MIT | Runtime concurrency support |
 | annotated-types / annotated-doc / typing-inspection | MIT | Typing support |

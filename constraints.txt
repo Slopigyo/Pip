@@ -4,7 +4,7 @@ fastapi==0.141.1
 pydantic==2.13.4
 uvicorn==0.52.3
 starlette==1.6.0
-pypdf==6.21.2
+pypdf==7.4.2
 anyio==4.14.2
 annotated-types==0.8.0
 annotated-doc==0.0.5

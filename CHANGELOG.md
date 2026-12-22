@@ -12,6 +12,10 @@ Pip — Personal Insight Pathfinder. Versions describe the local prototype, not 
 - Add a Windows GitHub Actions workflow for deterministic Python and mocked JavaScript checks, without model downloads or live inference.
 - Make optional Chrome smoke checks use an explicitly configured existing executable instead of a developer-specific home path; retain disposable profiles and the no-Edge/no-download safeguards.
 
+### Security
+
+- Upgrade `pypdf` to 7.4.2 to address excessive memory use and long or nonterminating parsing of malformed PDFs. For an existing installation, run `.venv\Scripts\python.exe -m pip install -c constraints.txt -e .` from the project folder.
+
 ### Fixed
 
 - Define the missing `Proposal.repaired_document_statement_indices` review metadata so structured proposals no longer fail strict-schema validation. Require distinct, in-range, nonnegative integer indices; keep the field application-owned and default it to an empty list for older workspaces. Evidence validation and explicit acceptance remain unchanged; no workspace reset or migration is required. Focused regression checks passed; see [validation status](docs/PUBLISHING.md#validation-status).
